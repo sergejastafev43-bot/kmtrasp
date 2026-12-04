@@ -1,7 +1,7 @@
 name: Update 25-CA-1 Schedule
 
 on:
-schedule:
+  schedule:
     - cron: "0 */2 * * *"
   workflow_dispatch:
 
